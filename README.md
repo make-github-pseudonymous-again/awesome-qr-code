@@ -23,6 +23,7 @@ A curated list of awesome QR code libraries, software and resources.
 ### Readers
 
 - [Web App](https://github.com/gokulkrishh/qrcodescan.in) - A progressive web application to scan QR codes.
+- [Fizzdoc](https://github.com/kingrishabdugar/fizzdoc) - A web app that reads codes from the camera, a photo or a pasted screenshot offline, and makes static codes with a logo.
 
 ### File Transfer
 
