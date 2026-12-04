@@ -58,6 +58,7 @@ that the library allows to generate QR codes.
 
 - [instascan `R`](https://github.com/schmich/instascan) - HTML5 QR code scanner using your webcam.
 - [qrious `W`](https://github.com/neocotic/qrious) - Pure JavaScript library for QR code generation using canvas.
+- [offline-qr-svg-js `W`](https://github.com/vutantai95/offline-qr-svg-js) - Zero-dependency pure JavaScript SVG generator (Node.js CJS/ESM and browsers) with zero external API calls.
 
 ### TypeScript
 
