@@ -110,6 +110,7 @@ that the library allows to generate QR codes.
 ## Resources
 
 - [zxing](https://github.com/zxing/zxing/wiki/Barcode-Contents) - QR code payload format catalog.
+- [Kit Printed QR URL Receipt Coverage Check](https://kit.chcbz.net/tools/printed-qr-url-receipt-coverage-check/#printed-scan-example) - Compares URLs from printed labels with saved destination observations after a migration, locally in the browser.
 
 
 ## Contributing
