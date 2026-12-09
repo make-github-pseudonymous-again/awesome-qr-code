@@ -12,6 +12,9 @@ A curated list of awesome QR code libraries, software and resources.
 ## Contents
 
 - [Apps](#apps)
+  - [Readers](#readers)
+  - [Batch Generators](#batch-generators)
+  - [File Transfer](#file-transfer)
 - [CLI](#cli)
 - [Libraries](#libraries)
 - [Resources](#resources)
@@ -23,6 +26,12 @@ A curated list of awesome QR code libraries, software and resources.
 ### Readers
 
 - [Web App](https://github.com/gokulkrishh/qrcodescan.in) - A progressive web application to scan QR codes.
+
+### Batch Generators
+
+Tools for turning spreadsheet rows into batches of printable codes.
+
+- [Bulk QR Code Generator for Excel and CSV](https://bulkqrcodegenerator.art/bulk-qr-code-generator-from-excel) - Create batches from spreadsheets with PNG ZIP and PDF exports; sign-in and available account credits required.
 
 ### File Transfer
 
