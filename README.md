@@ -29,6 +29,12 @@ A curated list of awesome QR code libraries, software and resources.
 - [qrcp](https://github.com/claudiodangelis/qrcp) - Transfer files over Wi-Fi from your computer to a mobile device by scanning a QR code without leaving the terminal.
 - [qr-filetransfer](https://github.com/sdushantha/qr-filetransfer) - Transfer files over Wi-Fi between your computer and your smartphone from the terminal.
 
+### Generators
+
+Online generators that run in the browser or as hosted web apps.
+
+- [500Toolbox QR Code Generator](https://www.500toolbox.com/tools/misc/qr-code-generator) - Free online generator that runs in the browser, with URL, text, email, phone, SMS, WiFi and vCard types, custom styles and logos, and PNG, SVG, JPG and WebP downloads.
+
 ## CLI
 
 - [qrencode](https://fukuchi.org/works/qrencode) - Command line tool to generate QR codes.
