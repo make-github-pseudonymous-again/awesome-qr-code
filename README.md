@@ -109,6 +109,7 @@ that the library allows to generate QR codes.
 
 ## Resources
 
+- [Check every code against its spreadsheet row before printing](https://www.charliiai.com/en-US/article/check-qr-batch-before-printing) - A reproducible CSV-to-PNG batch verification walkthrough with an offline checker and positive and negative fixtures.
 - [zxing](https://github.com/zxing/zxing/wiki/Barcode-Contents) - QR code payload format catalog.
 
 
