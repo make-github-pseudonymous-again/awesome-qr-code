@@ -110,6 +110,7 @@ that the library allows to generate QR codes.
 ## Resources
 
 - [zxing](https://github.com/zxing/zxing/wiki/Barcode-Contents) - QR code payload format catalog.
+- [Qilivo mask study](https://qilivo.com/guides/qr-mask-study/) - Compares jsQR and ZXing-C++ across eight masks, 66 image widths and two resampling methods.
 
 
 ## Contributing
