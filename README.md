@@ -20,6 +20,8 @@ A curated list of awesome QR code libraries, software and resources.
 
 ## Apps
 
+- [ShortURL.wiki](https://shorturl.wiki/en/) - Create a short link and download its PNG for printing or sharing; recurring API use has separate monthly plans.
+
 ### Readers
 
 - [Web App](https://github.com/gokulkrishh/qrcodescan.in) - A progressive web application to scan QR codes.
