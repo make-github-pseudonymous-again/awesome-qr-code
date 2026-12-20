@@ -26,7 +26,7 @@ A curated list of awesome QR code libraries, software and resources.
 
 ### Generators
 
-- [Masukaba](https://github.com/cybergorisrepo-cmyk/masukaba) - Desktop app for Windows, macOS and Linux that makes static codes, re-reads each one before saving, and exports batches and print sheets.
+- [Kodzy](https://github.com/KoolHippoLLC/kodzy) - Desktop app for Windows, macOS and Linux that makes static codes, re-reads each one before saving, and exports batches and print sheets.
 
 ### File Transfer
 
