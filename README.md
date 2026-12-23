@@ -20,6 +20,10 @@ A curated list of awesome QR code libraries, software and resources.
 
 ## Apps
 
+### Generators
+
+- [WiFi QR](https://play.google.com/store/apps/details?id=com.play3rs.wifiqr) - Android app that creates a Wi-Fi QR code (WPA/WPA2, WEP or open network) from the network name and password, to share access with guests.
+
 ### Readers
 
 - [Web App](https://github.com/gokulkrishh/qrcodescan.in) - A progressive web application to scan QR codes.
