@@ -110,6 +110,7 @@ that the library allows to generate QR codes.
 ## Resources
 
 - [zxing](https://github.com/zxing/zxing/wiki/Barcode-Contents) - QR code payload format catalog.
+- [QR Meadow — Error Correction & Print Contrast Guide](https://qrmeadow.com/guides/qr-error-correction-and-print-contrast) - Practical reference on QR error correction levels (L/M/Q/H), quiet zones, print contrast ratios, plus a free browser-side SVG/PNG QR generator (no signup).
 
 
 ## Contributing
