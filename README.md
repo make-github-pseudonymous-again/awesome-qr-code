@@ -110,6 +110,7 @@ that the library allows to generate QR codes.
 ## Resources
 
 - [zxing](https://github.com/zxing/zxing/wiki/Barcode-Contents) - QR code payload format catalog.
+- [Dot Proof](https://qr.dingyanyi.com/print-size) - Calculates whole printer dots per module from label width and resolution, allowing for a four-module quiet zone.
 
 
 ## Contributing
